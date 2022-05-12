@@ -2,8 +2,4 @@
 
 A assimilação de dados é o processo através do qual são determinadas as condições iniciais dos modelos numéricos. No contexto do MONAN, onde várias componentes devem ser consideradas (e.g., atmosfera, oceano, superfície terrestre), os desafios associados a esse processo são grandes. As diferentes componentes do sistema terrestre - a ser representado pelo MONAN, possuem diferentes escalas de tempo e a interação entre elas para a determinação das condições iniciais é um fator limitante. Além disso, a diversidade observações convencionais e não convencionais, com diferentes níveis de processamento (ou mesmo a falta de observações sobre uma determinada componente) e a sua combinação com os dados modelados em ponto de grade, contribuem para a melhor representação do estado inicial da componente, mas aumentam a complexidade e o custo computacional associado ao processo de assimilação.
 
-```mermaid
-graph LR;
-    A[Observações] --> C(Sistema de Assimilação de Dados) 
-    B[Modelo Numérico] -->|Previsão de Curto Prazo| C(Sistema de Assimilação de Dados) -->|Análise| B[Modelo Numérico] --> D[Pós-processamento]
-```
+[![](https://mermaid.ink/img/pako:eNqNkM1OwzAMgF8l8olJ6wv0gFRWbvxU7NjsYBqPRWrqKk4mjXUPgzggzognyIuRwjgi4ZNlff78c4SODUEJTx7Hnbp50IPKUbX3j0J-j-ktfZJsVFFcqtXF2kogh8qQqkSss_0MvPJcqNGwLNRP_1V7m7U9q7vo0ru3HX8rpsbT3sq5YxV9YNV4fObpf_JZUQ3ppbdC019DVN026UOK0XNHIuhoCLyBJTjyDq3Jxx7nLTWEHTnSUObU0BZjHzTo4ZTROBoMdG1sYA_lFnuhJWAMvD4MHZTBR_qFaov5d-5Mnb4Awi56Sw)](https://mermaid.live/edit#pako:eNqNkM1OwzAMgF8l8olJ6wv0gFRWbvxU7NjsYBqPRWrqKk4mjXUPgzggzognyIuRwjgi4ZNlff78c4SODUEJTx7Hnbp50IPKUbX3j0J-j-ktfZJsVFFcqtXF2kogh8qQqkSss_0MvPJcqNGwLNRP_1V7m7U9q7vo0ru3HX8rpsbT3sq5YxV9YNV4fObpf_JZUQ3ppbdC019DVN026UOK0XNHIuhoCLyBJTjyDq3Jxx7nLTWEHTnSUObU0BZjHzTo4ZTROBoMdG1sYA_lFnuhJWAMvD4MHZTBR_qFaov5d-5Mnb4Awi56Sw)
