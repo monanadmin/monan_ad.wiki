@@ -1,0 +1,1 @@
+# Memórias das Reuniões de Planejamento da Assimilação de Dados para o MONAN
