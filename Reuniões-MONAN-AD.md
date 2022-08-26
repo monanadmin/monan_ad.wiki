@@ -14,7 +14,11 @@
 5. Assimilação redes neurais global no CPTEC (Haroldo, 20 mim);
 6. Workshop em assimilação de dados a ser realizado em Outubro (Sapucci, 20 min).
 
-#### Pauta 1
+### Participantes
+
+Sapucci, João, Carlos, Aravéquia, Éder, Dirceu, Sérgio, Renato, Natália, Eduardo Barbosa, Luciana Mira, Haroldo, Liviany
+
+#### Organização do modo operante do grupo DAS-MONAN introdução e visão geral
 
 Sapucci faz uma introdução sobre o escopo das reuniões da assimilação de dados dentro do contexto do MONAN. Dá as boas vindas a todos e demonstra a sua satisfação com esta integração entre os componentes das várias divisões do INPE. Assinala que existe a necessidade de se integrar as divisões para que a assimilação de dados possa funcionar bem. Destaca que a proposta do MONAN é um projeto nacional, contextualizado dentro da Rede Nacional de Meteorologia e que esta é uma ótima oportunidade para que as atividades em assimilação de dados possam se organizar melhor dentro do INPE. Cita como atividades próximas os workshops entre as divisões da CGCT e da assimilação de dados. Abre a palavra para a contibuição de todos para externarem as suas percepções. 
 
@@ -22,13 +26,13 @@ Sapucci destaca que o servidor do INPE Kleber Naccarato, especialista em raios e
 
 Sobre a dinâmica de interação do grupo, comenta que o ideal seria já haver um processo operacional do MONAN, mas que, por outro lado, isso favorece as discussões do grupo no sentido de ser um fórum de discussões. Nesse sentido, relata sobre o plenejamento de um possível concurso onde deverá haver vagas para a assimilação de dados. Comenta sobre a ideia de vagas casadas, de forma que possa haver vagas em outras divisões mas que tenham foco em assimilação de dados, pensando de forma integrada ao contrário da forma particionada vigente.
 
-#### Pauta 2
+#### O status da assimilação no MONAN
 
 Sobre o processo pré-operacional da assimilação de dados no CPTEC, Sapucci comenta que a expectativa para o workshop entre as 3 divisões do CPTEC é o entendimento de que a atividade de assimilação de dados é importante por ser o alicerce para o MONAN. Nesse sentido, destaca que a DIPTC deve ter um processo pré-operacional para que seja apossível exercitar todo o processo de avaliação da assimilação de dados, incluindo a interação com a equipe de desenvolvimento do modelo e a avaliação do impacto dos dados assimilados. Destaca que isso foi exposto para o diretor do INPE e mostrou que isso é importante para o desenvolvumento do MONAN, de forma que o JEDI possa também passar por esse ambiente. Por outro lado, a justificadiva da DIPTC é a restrição de uso das máquinas, mas que a implementação da asimilação está na lista da DIPTC. Comenta que o Clésio (diretor do INPE) foi convidado para o workshop para falar sobre a importância da assimilação de dados e falar sobre a importância da operacionalização da assimilação de dados no centro.
 
 Sapucci destaca que as atividades deste grupo será olhar para os macro prolemas e que os micro problemas serão abordados no dia a dia. 
 
-#### Pauta 3
+#### Status do pré para a assimilação
 
 Seguindo a pauta, Sapucci faz uma introdução ao trabalho do Eduardo Barbosa sobre o processamento dos dados. Comenta que esse trabalho está relacionado com a organização de uma base de dados para a assimilação de dados. Cita que os trabalhos anteriores nesse assunto não consideravam um pré-processamento específico para a assimilação de dados, o que inlcui padronização, checagem por dados duplicados entre outros aspectos diferentes, o que é mais adequado para as atividades de assimilação de dados do centro. Destaca também o trabalho da Luciana Mira sobre a recepção, organização e manutenção de um histórico sobre os dados recebidos do NCEP para uso no CPTEC.
 
@@ -38,7 +42,7 @@ Sapucci ressalta a importância do trabalho realizado pelo grupo do Eduardo e re
 
 Sapucci comenta que é importante o envolvimento dos especialistas em dados em apoio do grupo do Eduardo. Comenta que a sua atuação, quanto aos dados de rádio ocultação, é importante e deve se comprometar com o grupo do Eduardo, a exemplo da Rosio. 
 
-#### Pauta 4
+#### Geração do dados PrepBUFR de radiância em paralelo
 
 Sapucci convida o Sérgio para a apresentação dele sobre a geração dos dados PrepBUFR com processamento paralelo. Durante a sua apresentação, Sergio cita que iniciou o trabalho em Março de 2020. Mostra gráficos comparando o tempo de decodificação dos dados em termos do volume de dados. Mostra que o tempo de processamento é bem menor, aproximadamente 5 min em comparação com os 20 min anteriores (para os dados convencionais). Cita que fez testes mais extensivos (nos últimos dois anos), considerando aproximadamente 10 milhões de observações (considerando dados convencionais e não convencionais) e que o tempo de processamento dos dados do AMSU (a maior quantidade) não é muito diferente dos demais dados. Comenta que o tempo de processamento obtido é bastante adequado para a asimilação operacional. Para os dados do IASI, por outro lado, cita que o tempo de processamento é muito alto (aproximadamente 40 min) e que isso se deve à complexidade da estrutura de dados do IASI. Comenta que o algorítmo para a decodifiação desses dados acaba sendo mais complexa e que isso faz com que os dados sejam processados em um tempo maior. 
 
@@ -46,9 +50,13 @@ Sérgio parabeniza o Eduardo sobre a sua apresentação. Pergunta se os procedim
 
 Sapucci agradece o Sergio e comenta que esse é um trabalho muito importante. Comenta que é necessário contextualizar o trabalho para a apresentação no workshp da assimilação de dados.
 
-#### Pauta 5
+#### Assimilação redes neurais global no CPTEC
 
 Na próxima apresentação, Sapucci convida o Haroldo para falar sobre o seu trabalho com a assimilação de dados utilizando redes naurais. Haroldo inicia a sua apresentação e comenta sobre os trabalhos que tem realizado na área de problemas inversos, aplicados em diversas áreas. Cita que o seu interesse em redes neurais artificais começou com um problema inverso na área de meteorologia, com perfis recuperados de temperatura. Faz uma rápida revisão sobre diversos métodos de assimilação de dados e aspectos das teorias destes métodos. Chega ao Filtro de Kalman, discute alguns aspectos impotantes. Sapucci agradece a apresentação do Haroldo, enaltece a sua importância e reconhece que as suas atividades são importantes para o desenvolvimento da assimilação de dados no contexto do MONAN. Comenta que na área científica, há muitas parcerias que são profícuas e que em algum momento elas devem ser traduzidas para a área operacional. No ambiente técnico no grupo, Sapucci pergunta como esses desenvolvimento podem ser traduzidos em produtos. Aproveita a oprtaunidade para expressar interesse nos seus desenvolvimentos e que este é o ambiente para que o Haroldo possa também desenvolver os seus produtos. Cita que e emulação da análise do NCEP é feita utilizando os dados que são recebidos pelo CPTEC, é também de interesse do centro. 
+
+#### Workshop em assimilação de dados a ser realizado em Outubro
+
+Sapucci faz uma rápida apresentação sobre o cronograma inicial do workshop da assimilação de dados. Explica para os participantes a estratégia de organização das apresentações e convida a todos para darem as suas contribuições.
 </details>
 
 <!-- 
