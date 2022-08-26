@@ -79,3 +79,7 @@ Sapucci faz uma rápida apresentação sobre o cronograma inicial do workshop da
   ```
 </details>
 -->
+
+## Repositório das apresentações 
+
+https://github.com/monanadmin/monan_ad/tree/main/reunioes
